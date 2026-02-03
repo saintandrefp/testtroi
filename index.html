@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SciCap - Scientific Events &amp; Training</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "accent-emerald": "#10b981",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex min-h-screen flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full border-b border-solid border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+<div class="flex items-center gap-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">science</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">SciCap</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Activities</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex h-10 px-4 items-center justify-center rounded-lg text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        Login
+                    </button>
+<button class="flex h-10 px-5 items-center justify-center rounded-lg bg-primary text-white text-sm font-bold hover:bg-primary/90 shadow-sm transition-all">
+                        Register
+                    </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden bg-slate-900">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/80 to-transparent z-10"></div>
+<img alt="Scientific researchers working in a high-tech lab" class="h-full w-full object-cover" data-alt="Scientific researchers working in a high-tech lab environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtTEU758CVyzMDrdJYFHlVhMBubsXVWjMosGv8NL0uUOaNg3RBnoJ6OVIes_g0L7-vYfpYCLYnpDFQ2LDBoEwj2022tn0utqAmVjjuOy01s2v-T_l4jtI5oIG9MgYvUK2CYLgHaUrYJxEVnna8f-CilO2b4DtRTUZ6YIl2w-PkEE7NAHpkFxDUuwe3gdWa4mz81mYqPTOflIPdL7BWOu3GSZz5rTUjhs389cXlI5s7HvixtiC_V2fF_AJm6I4_TEllYnlGU9sCIV8"/>
+</div>
+<div class="relative z-20 mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-10 flex flex-col items-start gap-8">
+<div class="max-w-2xl">
+<h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-6xl mb-6">
+                            Excellence in Scientific <br class="hidden md:block"/> Capacity Building
+                        </h1>
+<p class="text-lg leading-8 text-slate-300 mb-8">
+                            Empowering the next generation of researchers through world-class training, high-impact mentorship, and global academic collaboration.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<button class="flex h-12 px-8 items-center justify-center rounded-lg bg-primary text-white font-bold hover:bg-primary/90 transition-all">
+                                Explore Our Programs
+                            </button>
+<button class="flex h-12 px-8 items-center justify-center rounded-lg border border-white/30 bg-white/10 text-white font-bold backdrop-blur-sm hover:bg-white/20 transition-all">
+                                View Calendar
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Section -->
+<section class="py-20 bg-white dark:bg-background-dark/50">
+<div class="mx-auto max-w-4xl px-6 text-center">
+<h4 class="text-sm font-bold uppercase tracking-widest text-primary mb-4">Our Mission</h4>
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl mb-6">Fostering Academic Rigor Globally</h2>
+<p class="text-xl leading-relaxed text-slate-600 dark:text-slate-400">
+                        We are dedicated to fostering academic excellence and global scientific collaboration by providing high-quality training, hands-on workshops, and personalized mentorship to researchers and students worldwide.
+                    </p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-20 bg-background-light dark:bg-background-dark px-6">
+<div class="mx-auto max-w-7xl lg:px-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div class="max-w-2xl">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">Core Services</h2>
+<p class="text-slate-600 dark:text-slate-400">Comprehensive support for the modern scientist's career lifecycle.</p>
+</div>
+<a class="text-primary font-bold hover:underline flex items-center gap-1" href="#">
+                            View all services <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-8 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-all hover:-translate-y-1">
+<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">book_4</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Scientific Training</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                Curated curricula covering methodology, data analysis, and technical writing for publications.
+                            </p>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-8 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-all hover:-translate-y-1">
+<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-accent-emerald/10 text-accent-emerald">
+<span class="material-symbols-outlined text-3xl">labs</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Practical Workshops</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                Hands-on sessions focused on laboratory techniques, software proficiency, and experimental design.
+                            </p>
+</div>
+<!-- Card 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-8 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-all hover:-translate-y-1">
+<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-orange-100 text-orange-600">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Conferences</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                International seminars and symposia bringing together leading experts to share cutting-edge research.
+                            </p>
+</div>
+<!-- Card 4 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-800 p-8 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-all hover:-translate-y-1">
+<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-purple-100 text-purple-600">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Research Mentoring</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                Personalized guidance from established researchers to help navigate your academic career path.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Events Section -->
+<section class="py-20 bg-white dark:bg-background-dark/30">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white mb-10">Recent &amp; Upcoming Events</h2>
+<div class="space-y-4">
+<!-- Event 1 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 rounded-xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors group">
+<div class="flex flex-col items-center justify-center min-w-[100px] h-24 rounded-lg bg-primary/10 border border-primary/20 text-primary">
+<span class="text-xs font-bold uppercase tracking-wider">Oct</span>
+<span class="text-3xl font-black">12</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="inline-flex items-center rounded-full bg-accent-emerald/10 px-2.5 py-0.5 text-xs font-medium text-accent-emerald">Live Workshop</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Online
+                                    </span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Bio-Statistics &amp; R for Researchers 2024</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Advanced statistical modeling techniques using R-programming for biological data sets.</p>
+</div>
+<button class="w-full md:w-auto px-6 h-10 rounded-lg bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-all">
+                                Register
+                            </button>
+</div>
+<!-- Event 2 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 rounded-xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors group">
+<div class="flex flex-col items-center justify-center min-w-[100px] h-24 rounded-lg bg-slate-100 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-300">
+<span class="text-xs font-bold uppercase tracking-wider">Nov</span>
+<span class="text-3xl font-black">04</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">Seminar</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Cambridge, UK
+                                    </span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Ethical AI in Modern Genomics</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Exploring the intersection of artificial intelligence, genomics data, and ethical frameworks.</p>
+</div>
+<button class="w-full md:w-auto px-6 h-10 rounded-lg bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-all">
+                                Register
+                            </button>
+</div>
+<!-- Event 3 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 rounded-xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors group">
+<div class="flex flex-col items-center justify-center min-w-[100px] h-24 rounded-lg bg-slate-100 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-300">
+<span class="text-xs font-bold uppercase tracking-wider">Dec</span>
+<span class="text-3xl font-black">18</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="inline-flex items-center rounded-full bg-purple-100 px-2.5 py-0.5 text-xs font-medium text-purple-600">Mentoring</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Online
+                                    </span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Grant Writing &amp; Funding Strategy</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Practical tips for writing winning grant proposals for Horizon Europe and NIH programs.</p>
+</div>
+<button class="w-full md:w-auto px-6 h-10 rounded-lg bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-all">
+                                Register
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-16">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div class="space-y-6">
+<div class="flex items-center gap-2">
+<div class="flex h-8 w-8 items-center justify-center rounded bg-primary text-white">
+<span class="material-symbols-outlined text-xl">science</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-white">SciCap</h2>
+</div>
+<p class="text-sm leading-relaxed text-slate-400">
+                            Advancing scientific discovery through rigorous training and global mentorship. Join our community of over 50,000 researchers worldwide.
+                        </p>
+<div class="flex gap-4">
+<a class="h-10 w-10 flex items-center justify-center rounded-lg bg-slate-800 text-slate-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="h-10 w-10 flex items-center justify-center rounded-lg bg-slate-800 text-slate-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Upcoming Workshops</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Certification Programs</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Research Grants</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Mentorship Portal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Our Partners</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Contact Us</h4>
+<ul class="space-y-4 text-sm text-slate-400">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">mail</span>
+<span>hello@scicap.org</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+<span>123 Research Blvd, Academic Quarter<br/>London, UK</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+<p>© 2024 SciCap Capacity Building Platform. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
